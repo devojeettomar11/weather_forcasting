@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🌤 Weather Forecast Application</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="bg-clear text-white min-h-screen flex flex-col items-center justify-center p-6 overflow-hidden">
+
+  <!-- Animated Weather Background -->
+  <div id="weatherAnimation" class="absolute top-0 left-0 w-full h-full pointer-events-none"></div>
+
+  <h1 class="text-4xl font-extrabold mb-8 text-center">🌤 Weather Forecast Application</h1>
+
+  <div class="bg-white bg-opacity-20 rounded-xl p-8 shadow-xl flex flex-col gap-6 w-full max-w-md z-10">
+    <input id="cityInput" type="text" placeholder="Enter city name" class="p-3 rounded-md text-black w-full" />
+    <div class="flex flex-wrap gap-3 justify-center">
+      <button id="searchBtn" class="bg-blue-500 hover:bg-blue-600 text-white rounded-md px-4 py-2">Search</button>
+      <button id="locationBtn" class="bg-green-500 hover:bg-green-600 text-white rounded-md px-4 py-2">Use My Location</button>
+      <button id="recentBtn" class="bg-gray-600 hover:bg-gray-700 text-white rounded-md px-4 py-2">Recent Cities</button>
+      <button id="forecastBtn" class="bg-orange-500 hover:bg-orange-600 text-white rounded-md px-4 py-2">5-Day Forecast</button>
+    </div>
+    <label class="flex items-center gap-2">
+      <input type="checkbox" id="tempToggle" class="rounded" />
+      Show Temperature in °F
+    </label>
+  </div>
+
+  <div id="weatherAlert" class="bg-red-600 p-4 rounded-lg mt-4 hidden text-center w-full max-w-md z-10"></div>
+  <div id="errorMessage" class="bg-red-500 p-4 rounded-lg mt-4 hidden text-center w-full max-w-md z-10"></div>
+  <pre id="output" class="bg-black bg-opacity-50 p-4 rounded-lg mt-4 w-full max-w-md whitespace-pre-wrap text-center z-10"></pre>
+  <div id="cards" class="flex flex-wrap gap-6 mt-8 justify-center w-full max-w-4xl z-10"></div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
